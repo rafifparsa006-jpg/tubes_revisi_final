@@ -1,0 +1,7 @@
+# Code::Blocks build & IDE artifacts
+bin/
+obj/
+*.depend
+*.layout
+*.o
+*.exe
